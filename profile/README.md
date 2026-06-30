@@ -1,5 +1,5 @@
+[![Capa-7.png](https://i.postimg.cc/RFxCCd2p/Capa-7.png)](https://postimg.cc/xkgVtvfL)
 <div align="center">
-  <img src="res/OBSICODE-NO-LINE.png" alt="OBSICODE" width="500"/>
 
   ### Sistemas que crecen sin romperse
 </div>
